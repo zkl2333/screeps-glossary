@@ -28,7 +28,7 @@ console.log(pkg.resources.XUH2O.zhHans); // "T3 攻击强化"
 ```js
 import glossary, { resources, structures, powers, terms } from 'screeps-glossary';
 
-console.log(glossary.structures.powerSpawn.zhHans); // "超能母巢"
+console.log(glossary.structures.powerSpawn.zhHans); // "Power Spawn"
 console.log(powers.PWR_GENERATE_OPS.zhHans); // "生成 ops"
 ```
 
@@ -58,8 +58,8 @@ import rawGlossary from 'screeps-glossary/glossary.json';
 
 1. **`Shard` 保持原词**：一律保留 `Shard` 原词，跨端统一称作 `Shard` / `跨 Shard`。
 2. **矿物元素边界**：仅 `H`（氢）、`O`（氧）、`X`（催化剂）译为中文；5 种虚构矿（`U` / `L` / `K` / `Z` / `G`）一律保留英文原词（`Utrium` / `Lemergium` / `Keanium` / `Zynthium` / `Ghodium`）及字母代码；压缩矿与基础合剂采用「压缩 U/L/Z/K 棒」「熔融 G」「ZK 合剂」「UL 合剂」。
-3. **资源、账号道具与商品短名**：`power` → 超能、`ops` → 操作点、`token` → 令牌、`pixel` → 像素、`accessKey` → 通行密钥；窄屏紧凑场景使用 `shortZh`（当其与 `zhHans` 不同时提供）。
-4. **单位与高频概念**：`Creep` / `creep` 保留原词；`Power Creep` 写作 `超能 creep`（对象类型标签写作 `power creep`）；`Link`、`Tick`、`Segment` 等社区通用标识符保持可辨识的英文缩写或双语标注。
+3. **保留英文原词的资源与账号道具**：`power`（Power）、`ops`（Ops）、`token`（Subscription Token / Token）、`pixel`（Pixel）、`accessKey`（Access Key）全部保留英文原词不翻；窄屏紧凑场景使用 `shortZh`（当其与 `zhHans` 不同时提供）。
+4. **单位与高频概念**：`Creep` / `creep`、`Power Creep`、`Power Spawn`、`Power Bank` 等专有名词保留英文原词；`Link`、`Tick`、`Segment` 等社区通用标识符保持可辨识的英文缩写或双语标注。
 
 ### 禁止错译说明
 
@@ -76,8 +76,8 @@ import rawGlossary from 'screeps-glossary/glossary.json';
 | Code | English (`en`) | 中文全称 (`zhHans`) | 窄屏短名 (`shortZh`) | 分组 (`category`) |
 | --- | --- | --- | --- | --- |
 | `energy` | Energy | 能量 | — | `base` |
-| `power` | Power | 超能 (Power) | 超能 | `base` |
-| `ops` | Ops | 操作点 (Ops) | 操作点 | `base` |
+| `power` | Power | Power | — | `base` |
+| `ops` | Ops | Ops | — | `base` |
 | `H` | Hydrogen (H) | 氢 (Hydrogen) | 氢 | `mineral` |
 | `O` | Oxygen (O) | 氧 (Oxygen) | 氧 | `mineral` |
 | `U` | Utrium (U) | Utrium (U) | Utrium | `mineral` |
@@ -86,10 +86,10 @@ import rawGlossary from 'screeps-glossary/glossary.json';
 | `Z` | Zynthium (Z) | Zynthium (Z) | Zynthium | `mineral` |
 | `X` | Catalyst (X) | 催化剂 (Catalyst) | 催化剂 | `mineral` |
 | `G` | Ghodium (G) | Ghodium (G) | Ghodium | `mineral` |
-| `token` | Subscription Token | 订阅令牌 (Token) | 令牌 | `account` |
-| `pixel` | Pixel | 像素 (Pixel) | 像素 | `account` |
+| `token` | Subscription Token | Subscription Token | Token | `account` |
+| `pixel` | Pixel | Pixel | — | `account` |
 | `cpuUnlock` | CPU Unlock | CPU 解锁卡 | CPU 解锁 | `account` |
-| `accessKey` | Access Key | 通行密钥 | — | `account` |
+| `accessKey` | Access Key | Access Key | — | `account` |
 | `OH` | Hydroxide (OH) | 氢氧根 (OH) | OH | `compound` |
 | `ZK` | Zynthium Keanite (ZK) | ZK 合剂 (Zynthium Keanite) | ZK | `compound` |
 | `UL` | Utrium Lemergite (UL) | UL 合剂 (Utrium Lemergite) | UL | `compound` |
@@ -182,13 +182,13 @@ import rawGlossary from 'screeps-glossary/glossary.json';
 | `terminal` | Terminal | 终端 | — | `structure` |
 | `observer` | Observer | 观察者 | — | `structure` |
 | `factory` | Factory | 工厂 | — | `structure` |
-| `powerSpawn` | Power Spawn | 超能母巢 | — | `structure` |
+| `powerSpawn` | Power Spawn | Power Spawn | — | `structure` |
 | `nuker` | Nuker | 核弹发射井 | — | `structure` |
 | `controller` | Controller | 控制器 | — | `natural` |
 | `source` | Source | 能量源 | — | `natural` |
 | `mineral` | Mineral | 矿物 | — | `natural` |
 | `deposit` | Deposit | 沉积物 | — | `natural` |
-| `powerBank` | Power Bank | 超能宝库 | — | `natural` |
+| `powerBank` | Power Bank | Power Bank | — | `natural` |
 | `portal` | Portal | 传送门 | — | `natural` |
 | `keeperLair` | Keeper Lair | 守卫巢穴 | — | `npc` |
 | `invaderCore` | Invader Core | 入侵核心 | — | `npc` |
@@ -223,7 +223,7 @@ import rawGlossary from 'screeps-glossary/glossary.json';
 | `PWR_REGEN_SOURCE` | `13` | Regen Source | 能量源再生 | `economy` |
 | `PWR_REGEN_MINERAL` | `14` | Regen Mineral | 矿物再生 | `economy` |
 | `PWR_DISRUPT_TERMINAL` | `15` | Disrupt Terminal | 封锁敌方终端 | `offense` |
-| `PWR_OPERATE_POWER` | `16` | Operate Power | 强化超能母巢 | `economy` |
+| `PWR_OPERATE_POWER` | `16` | Operate Power | 强化 Power Spawn | `economy` |
 | `PWR_FORTIFY` | `17` | Fortify | 绝对加固 | `defense` |
 | `PWR_OPERATE_CONTROLLER` | `18` | Operate Controller | 强化控制器 | `economy` |
 | `PWR_OPERATE_FACTORY` | `19` | Operate Factory | 赋能工厂 | `economy` |
@@ -236,7 +236,7 @@ import rawGlossary from 'screeps-glossary/glossary.json';
 | `cpu` | CPU | CPU | — |
 | `bucket` | Bucket | CPU Bucket | 桶 |
 | `gcl` | Global Control Level (GCL) | 全局控制等级 (GCL) | GCL |
-| `gpl` | Global Power Level (GPL) | 全局超能等级 (GPL) | GPL |
+| `gpl` | Global Power Level (GPL) | 全局 Power 等级 (GPL) | GPL |
 | `rcl` | Room Control Level (RCL) | 控制器等级 (RCL) | RCL |
 | `credits` | Credits | 信用点 | — |
 | `ttl` | Time to Live (TTL) | 剩余寿命 | TTL |
@@ -244,7 +244,7 @@ import rawGlossary from 'screeps-glossary/glossary.json';
 | `segment` | Segment | 存储段 (Segment) | Segment |
 | `room` | Room | 房间 | — |
 | `creep` | Creep | creep | — |
-| `powerCreep` | Power Creep | 超能 creep | power creep |
+| `powerCreep` | Power Creep | Power Creep | power creep |
 | `flag` | Flag | 旗帜 | — |
 | `constructionSite` | Construction Site | 建筑工地 | 工地 |
 | `tick` | Tick | Tick | — |

@@ -7,14 +7,12 @@
     },
     "power": {
       "en": "Power",
-      "zhHans": "超能 (Power)",
-      "shortZh": "超能",
+      "zhHans": "Power",
       "category": "base"
     },
     "ops": {
       "en": "Ops",
-      "zhHans": "操作点 (Ops)",
-      "shortZh": "操作点",
+      "zhHans": "Ops",
       "category": "base"
     },
     "H": {
@@ -67,14 +65,13 @@
     },
     "token": {
       "en": "Subscription Token",
-      "zhHans": "订阅令牌 (Token)",
-      "shortZh": "令牌",
+      "zhHans": "Subscription Token",
+      "shortZh": "Token",
       "category": "account"
     },
     "pixel": {
       "en": "Pixel",
-      "zhHans": "像素 (Pixel)",
-      "shortZh": "像素",
+      "zhHans": "Pixel",
       "category": "account"
     },
     "cpuUnlock": {
@@ -85,7 +82,7 @@
     },
     "accessKey": {
       "en": "Access Key",
-      "zhHans": "通行密钥",
+      "zhHans": "Access Key",
       "category": "account"
     },
     "OH": {
@@ -582,7 +579,7 @@
     },
     "powerSpawn": {
       "en": "Power Spawn",
-      "zhHans": "超能母巢",
+      "zhHans": "Power Spawn",
       "category": "structure"
     },
     "nuker": {
@@ -612,7 +609,7 @@
     },
     "powerBank": {
       "en": "Power Bank",
-      "zhHans": "超能宝库",
+      "zhHans": "Power Bank",
       "category": "natural"
     },
     "portal": {
@@ -781,7 +778,7 @@
     "PWR_OPERATE_POWER": {
       "id": 16,
       "en": "Operate Power",
-      "zhHans": "强化超能母巢",
+      "zhHans": "强化 Power Spawn",
       "category": "economy"
     },
     "PWR_FORTIFY": {
@@ -824,7 +821,7 @@
     },
     "gpl": {
       "en": "Global Power Level (GPL)",
-      "zhHans": "全局超能等级 (GPL)",
+      "zhHans": "全局 Power 等级 (GPL)",
       "shortZh": "GPL"
     },
     "rcl": {
@@ -860,7 +857,7 @@
     },
     "powerCreep": {
       "en": "Power Creep",
-      "zhHans": "超能 creep",
+      "zhHans": "Power Creep",
       "shortZh": "power creep"
     },
     "flag": {
