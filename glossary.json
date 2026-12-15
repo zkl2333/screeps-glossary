@@ -1,0 +1,965 @@
+{
+  "resources": {
+    "energy": {
+      "en": "Energy",
+      "zhHans": "能量",
+      "category": "base"
+    },
+    "power": {
+      "en": "Power",
+      "zhHans": "超能 (Power)",
+      "shortZh": "超能",
+      "category": "base"
+    },
+    "ops": {
+      "en": "Ops",
+      "zhHans": "操作点 (Ops)",
+      "shortZh": "操作点",
+      "category": "base"
+    },
+    "H": {
+      "en": "Hydrogen (H)",
+      "zhHans": "氢 (Hydrogen)",
+      "shortZh": "氢",
+      "category": "mineral"
+    },
+    "O": {
+      "en": "Oxygen (O)",
+      "zhHans": "氧 (Oxygen)",
+      "shortZh": "氧",
+      "category": "mineral"
+    },
+    "U": {
+      "en": "Utrium (U)",
+      "zhHans": "Utrium (U)",
+      "shortZh": "Utrium",
+      "category": "mineral"
+    },
+    "L": {
+      "en": "Lemergium (L)",
+      "zhHans": "Lemergium (L)",
+      "shortZh": "Lemergium",
+      "category": "mineral"
+    },
+    "K": {
+      "en": "Keanium (K)",
+      "zhHans": "Keanium (K)",
+      "shortZh": "Keanium",
+      "category": "mineral"
+    },
+    "Z": {
+      "en": "Zynthium (Z)",
+      "zhHans": "Zynthium (Z)",
+      "shortZh": "Zynthium",
+      "category": "mineral"
+    },
+    "X": {
+      "en": "Catalyst (X)",
+      "zhHans": "催化剂 (Catalyst)",
+      "shortZh": "催化剂",
+      "category": "mineral"
+    },
+    "G": {
+      "en": "Ghodium (G)",
+      "zhHans": "Ghodium (G)",
+      "shortZh": "Ghodium",
+      "category": "mineral"
+    },
+    "token": {
+      "en": "Subscription Token",
+      "zhHans": "订阅令牌 (Token)",
+      "shortZh": "令牌",
+      "category": "account"
+    },
+    "pixel": {
+      "en": "Pixel",
+      "zhHans": "像素 (Pixel)",
+      "shortZh": "像素",
+      "category": "account"
+    },
+    "cpuUnlock": {
+      "en": "CPU Unlock",
+      "zhHans": "CPU 解锁卡",
+      "shortZh": "CPU 解锁",
+      "category": "account"
+    },
+    "accessKey": {
+      "en": "Access Key",
+      "zhHans": "通行密钥",
+      "category": "account"
+    },
+    "OH": {
+      "en": "Hydroxide (OH)",
+      "zhHans": "氢氧根 (OH)",
+      "shortZh": "OH",
+      "category": "compound"
+    },
+    "ZK": {
+      "en": "Zynthium Keanite (ZK)",
+      "zhHans": "ZK 合剂 (Zynthium Keanite)",
+      "shortZh": "ZK",
+      "category": "compound"
+    },
+    "UL": {
+      "en": "Utrium Lemergite (UL)",
+      "zhHans": "UL 合剂 (Utrium Lemergite)",
+      "shortZh": "UL",
+      "category": "compound"
+    },
+    "UH": {
+      "en": "T1 Attack Boost",
+      "zhHans": "T1 攻击强化",
+      "shortZh": "T1 攻击",
+      "category": "compound"
+    },
+    "UO": {
+      "en": "T1 Harvest Boost",
+      "zhHans": "T1 采集强化",
+      "shortZh": "T1 采集",
+      "category": "compound"
+    },
+    "KH": {
+      "en": "T1 Carry Boost",
+      "zhHans": "T1 运载强化",
+      "shortZh": "T1 运载",
+      "category": "compound"
+    },
+    "KO": {
+      "en": "T1 Ranged Boost",
+      "zhHans": "T1 远程强化",
+      "shortZh": "T1 远程",
+      "category": "compound"
+    },
+    "LH": {
+      "en": "T1 Build/Repair Boost",
+      "zhHans": "T1 建造/维修强化",
+      "shortZh": "T1 建造",
+      "category": "compound"
+    },
+    "LO": {
+      "en": "T1 Heal Boost",
+      "zhHans": "T1 治疗强化",
+      "shortZh": "T1 治疗",
+      "category": "compound"
+    },
+    "ZH": {
+      "en": "T1 Dismantle Boost",
+      "zhHans": "T1 拆除强化",
+      "shortZh": "T1 拆除",
+      "category": "compound"
+    },
+    "ZO": {
+      "en": "T1 Move Boost",
+      "zhHans": "T1 移动强化",
+      "shortZh": "T1 移动",
+      "category": "compound"
+    },
+    "GH": {
+      "en": "T1 Upgrade Boost",
+      "zhHans": "T1 升级强化",
+      "shortZh": "T1 升级",
+      "category": "compound"
+    },
+    "GO": {
+      "en": "T1 Tough Boost",
+      "zhHans": "T1 减伤强化",
+      "shortZh": "T1 减伤",
+      "category": "compound"
+    },
+    "UH2O": {
+      "en": "T2 Attack Boost",
+      "zhHans": "T2 攻击强化",
+      "shortZh": "T2 攻击",
+      "category": "compound"
+    },
+    "UHO2": {
+      "en": "T2 Harvest Boost",
+      "zhHans": "T2 采集强化",
+      "shortZh": "T2 采集",
+      "category": "compound"
+    },
+    "KH2O": {
+      "en": "T2 Carry Boost",
+      "zhHans": "T2 运载强化",
+      "shortZh": "T2 运载",
+      "category": "compound"
+    },
+    "KHO2": {
+      "en": "T2 Ranged Boost",
+      "zhHans": "T2 远程强化",
+      "shortZh": "T2 远程",
+      "category": "compound"
+    },
+    "LH2O": {
+      "en": "T2 Build/Repair Boost",
+      "zhHans": "T2 建造/维修强化",
+      "shortZh": "T2 建造",
+      "category": "compound"
+    },
+    "LHO2": {
+      "en": "T2 Heal Boost",
+      "zhHans": "T2 治疗强化",
+      "shortZh": "T2 治疗",
+      "category": "compound"
+    },
+    "ZH2O": {
+      "en": "T2 Dismantle Boost",
+      "zhHans": "T2 拆除强化",
+      "shortZh": "T2 拆除",
+      "category": "compound"
+    },
+    "ZHO2": {
+      "en": "T2 Move Boost",
+      "zhHans": "T2 移动强化",
+      "shortZh": "T2 移动",
+      "category": "compound"
+    },
+    "GH2O": {
+      "en": "T2 Upgrade Boost",
+      "zhHans": "T2 升级强化",
+      "shortZh": "T2 升级",
+      "category": "compound"
+    },
+    "GHO2": {
+      "en": "T2 Tough Boost",
+      "zhHans": "T2 减伤强化",
+      "shortZh": "T2 减伤",
+      "category": "compound"
+    },
+    "XUH2O": {
+      "en": "T3 Attack Boost",
+      "zhHans": "T3 攻击强化",
+      "shortZh": "T3 攻击",
+      "category": "compound"
+    },
+    "XUHO2": {
+      "en": "T3 Harvest Boost",
+      "zhHans": "T3 采集强化",
+      "shortZh": "T3 采集",
+      "category": "compound"
+    },
+    "XKH2O": {
+      "en": "T3 Carry Boost",
+      "zhHans": "T3 运载强化",
+      "shortZh": "T3 运载",
+      "category": "compound"
+    },
+    "XKHO2": {
+      "en": "T3 Ranged Boost",
+      "zhHans": "T3 远程强化",
+      "shortZh": "T3 远程",
+      "category": "compound"
+    },
+    "XLH2O": {
+      "en": "T3 Build/Repair Boost",
+      "zhHans": "T3 建造/维修强化",
+      "shortZh": "T3 建造",
+      "category": "compound"
+    },
+    "XLHO2": {
+      "en": "T3 Heal Boost",
+      "zhHans": "T3 治疗强化",
+      "shortZh": "T3 治疗",
+      "category": "compound"
+    },
+    "XZH2O": {
+      "en": "T3 Dismantle Boost",
+      "zhHans": "T3 拆除强化",
+      "shortZh": "T3 拆除",
+      "category": "compound"
+    },
+    "XZHO2": {
+      "en": "T3 Move Boost",
+      "zhHans": "T3 移动强化",
+      "shortZh": "T3 移动",
+      "category": "compound"
+    },
+    "XGH2O": {
+      "en": "T3 Upgrade Boost",
+      "zhHans": "T3 升级强化",
+      "shortZh": "T3 升级",
+      "category": "compound"
+    },
+    "XGHO2": {
+      "en": "T3 Tough Boost",
+      "zhHans": "T3 减伤强化",
+      "shortZh": "T3 减伤",
+      "category": "compound"
+    },
+    "utrium_bar": {
+      "en": "Utrium Bar",
+      "zhHans": "压缩 U 棒 (Utrium Bar)",
+      "shortZh": "压缩 U",
+      "category": "compressed"
+    },
+    "lemergium_bar": {
+      "en": "Lemergium Bar",
+      "zhHans": "压缩 L 棒 (Lemergium Bar)",
+      "shortZh": "压缩 L",
+      "category": "compressed"
+    },
+    "zynthium_bar": {
+      "en": "Zynthium Bar",
+      "zhHans": "压缩 Z 棒 (Zynthium Bar)",
+      "shortZh": "压缩 Z",
+      "category": "compressed"
+    },
+    "keanium_bar": {
+      "en": "Keanium Bar",
+      "zhHans": "压缩 K 棒 (Keanium Bar)",
+      "shortZh": "压缩 K",
+      "category": "compressed"
+    },
+    "ghodium_melt": {
+      "en": "Ghodium Melt",
+      "zhHans": "熔融 G (Ghodium Melt)",
+      "shortZh": "熔融 G",
+      "category": "compressed"
+    },
+    "oxidant": {
+      "en": "Oxidant",
+      "zhHans": "氧化剂",
+      "category": "compressed"
+    },
+    "reductant": {
+      "en": "Reductant",
+      "zhHans": "还原剂",
+      "category": "compressed"
+    },
+    "purifier": {
+      "en": "Purifier",
+      "zhHans": "提纯剂",
+      "category": "compressed"
+    },
+    "battery": {
+      "en": "Battery",
+      "zhHans": "电池",
+      "category": "compressed"
+    },
+    "metal": {
+      "en": "Metal",
+      "zhHans": "金属 (Metal)",
+      "shortZh": "金属",
+      "category": "deposit"
+    },
+    "biomass": {
+      "en": "Biomass",
+      "zhHans": "生物质 (Biomass)",
+      "shortZh": "生物质",
+      "category": "deposit"
+    },
+    "silicon": {
+      "en": "Silicon",
+      "zhHans": "硅 (Silicon)",
+      "shortZh": "硅",
+      "category": "deposit"
+    },
+    "mist": {
+      "en": "Mist",
+      "zhHans": "薄雾 (Mist)",
+      "shortZh": "薄雾",
+      "category": "deposit"
+    },
+    "composite": {
+      "en": "Composite",
+      "zhHans": "复合材料",
+      "category": "commodity"
+    },
+    "crystal": {
+      "en": "Crystal",
+      "zhHans": "晶体",
+      "category": "commodity"
+    },
+    "liquid": {
+      "en": "Liquid",
+      "zhHans": "液态核心",
+      "category": "commodity"
+    },
+    "wire": {
+      "en": "Wire",
+      "zhHans": "导线 (Wire)",
+      "shortZh": "导线",
+      "category": "commodity"
+    },
+    "switch": {
+      "en": "Switch",
+      "zhHans": "开关 (Switch)",
+      "shortZh": "开关",
+      "category": "commodity"
+    },
+    "transistor": {
+      "en": "Transistor",
+      "zhHans": "晶体管",
+      "category": "commodity"
+    },
+    "microchip": {
+      "en": "Microchip",
+      "zhHans": "微芯片",
+      "category": "commodity"
+    },
+    "circuit": {
+      "en": "Circuit",
+      "zhHans": "电路板",
+      "category": "commodity"
+    },
+    "device": {
+      "en": "Device",
+      "zhHans": "精密设备",
+      "category": "commodity"
+    },
+    "alloy": {
+      "en": "Alloy",
+      "zhHans": "合金 (Alloy)",
+      "shortZh": "合金",
+      "category": "commodity"
+    },
+    "tube": {
+      "en": "Tube",
+      "zhHans": "导管 (Tube)",
+      "shortZh": "导管",
+      "category": "commodity"
+    },
+    "fixtures": {
+      "en": "Fixtures",
+      "zhHans": "固定件 (Fixtures)",
+      "shortZh": "固定件",
+      "category": "commodity"
+    },
+    "frame": {
+      "en": "Frame",
+      "zhHans": "框架 (Frame)",
+      "shortZh": "框架",
+      "category": "commodity"
+    },
+    "hydraulics": {
+      "en": "Hydraulics",
+      "zhHans": "液压件",
+      "category": "commodity"
+    },
+    "machine": {
+      "en": "Machine",
+      "zhHans": "机械装置",
+      "category": "commodity"
+    },
+    "cell": {
+      "en": "Cell",
+      "zhHans": "细胞 (Cell)",
+      "shortZh": "细胞",
+      "category": "commodity"
+    },
+    "phlegm": {
+      "en": "Phlegm",
+      "zhHans": "黏液 (Phlegm)",
+      "shortZh": "黏液",
+      "category": "commodity"
+    },
+    "tissue": {
+      "en": "Tissue",
+      "zhHans": "组织 (Tissue)",
+      "shortZh": "组织",
+      "category": "commodity"
+    },
+    "muscle": {
+      "en": "Muscle",
+      "zhHans": "肌肉 (Muscle)",
+      "shortZh": "肌肉",
+      "category": "commodity"
+    },
+    "organoid": {
+      "en": "Organoid",
+      "zhHans": "类器官",
+      "category": "commodity"
+    },
+    "organism": {
+      "en": "Organism",
+      "zhHans": "有机体",
+      "category": "commodity"
+    },
+    "condensate": {
+      "en": "Condensate",
+      "zhHans": "冷凝液",
+      "category": "commodity"
+    },
+    "concentrate": {
+      "en": "Concentrate",
+      "zhHans": "浓缩液",
+      "category": "commodity"
+    },
+    "extract": {
+      "en": "Extract",
+      "zhHans": "萃取液",
+      "category": "commodity"
+    },
+    "spirit": {
+      "en": "Spirit",
+      "zhHans": "精粹 (Spirit)",
+      "shortZh": "精粹",
+      "category": "commodity"
+    },
+    "emanation": {
+      "en": "Emanation",
+      "zhHans": "流溢 (Emanation)",
+      "shortZh": "流溢",
+      "category": "commodity"
+    },
+    "essence": {
+      "en": "Essence",
+      "zhHans": "本源 (Essence)",
+      "shortZh": "本源",
+      "category": "commodity"
+    }
+  },
+  "structures": {
+    "spawn": {
+      "en": "Spawn",
+      "zhHans": "母巢",
+      "category": "structure"
+    },
+    "extension": {
+      "en": "Extension",
+      "zhHans": "扩展",
+      "category": "structure"
+    },
+    "road": {
+      "en": "Road",
+      "zhHans": "道路",
+      "category": "structure"
+    },
+    "container": {
+      "en": "Container",
+      "zhHans": "容器",
+      "category": "structure"
+    },
+    "storage": {
+      "en": "Storage",
+      "zhHans": "仓库",
+      "category": "structure"
+    },
+    "tower": {
+      "en": "Tower",
+      "zhHans": "塔",
+      "category": "structure"
+    },
+    "rampart": {
+      "en": "Rampart",
+      "zhHans": "城墙",
+      "category": "structure"
+    },
+    "constructedWall": {
+      "en": "Constructed Wall",
+      "zhHans": "建筑墙壁",
+      "category": "structure"
+    },
+    "link": {
+      "en": "Link",
+      "zhHans": "Link",
+      "category": "structure"
+    },
+    "extractor": {
+      "en": "Extractor",
+      "zhHans": "矿机",
+      "category": "structure"
+    },
+    "lab": {
+      "en": "Lab",
+      "zhHans": "实验室",
+      "category": "structure"
+    },
+    "terminal": {
+      "en": "Terminal",
+      "zhHans": "终端",
+      "category": "structure"
+    },
+    "observer": {
+      "en": "Observer",
+      "zhHans": "观察者",
+      "category": "structure"
+    },
+    "factory": {
+      "en": "Factory",
+      "zhHans": "工厂",
+      "category": "structure"
+    },
+    "powerSpawn": {
+      "en": "Power Spawn",
+      "zhHans": "超能母巢",
+      "category": "structure"
+    },
+    "nuker": {
+      "en": "Nuker",
+      "zhHans": "核弹发射井",
+      "category": "structure"
+    },
+    "controller": {
+      "en": "Controller",
+      "zhHans": "控制器",
+      "category": "natural"
+    },
+    "source": {
+      "en": "Source",
+      "zhHans": "能量源",
+      "category": "natural"
+    },
+    "mineral": {
+      "en": "Mineral",
+      "zhHans": "矿物",
+      "category": "natural"
+    },
+    "deposit": {
+      "en": "Deposit",
+      "zhHans": "沉积物",
+      "category": "natural"
+    },
+    "powerBank": {
+      "en": "Power Bank",
+      "zhHans": "超能宝库",
+      "category": "natural"
+    },
+    "portal": {
+      "en": "Portal",
+      "zhHans": "传送门",
+      "category": "natural"
+    },
+    "keeperLair": {
+      "en": "Keeper Lair",
+      "zhHans": "守卫巢穴",
+      "category": "npc"
+    },
+    "invaderCore": {
+      "en": "Invader Core",
+      "zhHans": "入侵核心",
+      "category": "npc"
+    },
+    "terminalNode": {
+      "en": "Terminal Node",
+      "zhHans": "终端节点",
+      "category": "roomObject"
+    },
+    "nuke": {
+      "en": "Nuke",
+      "zhHans": "核弹",
+      "category": "roomObject"
+    },
+    "constructionSite": {
+      "en": "Construction Site",
+      "zhHans": "建筑工地",
+      "shortZh": "工地",
+      "category": "roomObject"
+    },
+    "tombstone": {
+      "en": "Tombstone",
+      "zhHans": "墓碑",
+      "category": "roomObject"
+    },
+    "ruin": {
+      "en": "Ruin",
+      "zhHans": "废墟",
+      "category": "roomObject"
+    },
+    "flag": {
+      "en": "Flag",
+      "zhHans": "旗帜",
+      "category": "roomObject"
+    },
+    "creep": {
+      "en": "Creep",
+      "zhHans": "creep",
+      "category": "roomObject"
+    },
+    "powerCreep": {
+      "en": "Power Creep",
+      "zhHans": "power creep",
+      "category": "roomObject"
+    },
+    "energy": {
+      "en": "Dropped Energy",
+      "zhHans": "掉落能量",
+      "category": "roomObject"
+    },
+    "resource": {
+      "en": "Dropped Resource",
+      "zhHans": "掉落资源",
+      "category": "roomObject"
+    }
+  },
+  "powers": {
+    "operator": {
+      "en": "Operator",
+      "zhHans": "操作员",
+      "category": "class"
+    },
+    "PWR_GENERATE_OPS": {
+      "id": 1,
+      "en": "Generate Ops",
+      "zhHans": "生成 ops",
+      "category": "economy"
+    },
+    "PWR_OPERATE_SPAWN": {
+      "id": 2,
+      "en": "Operate Spawn",
+      "zhHans": "强化母巢",
+      "category": "economy"
+    },
+    "PWR_OPERATE_TOWER": {
+      "id": 3,
+      "en": "Operate Tower",
+      "zhHans": "强化塔",
+      "category": "defense"
+    },
+    "PWR_OPERATE_STORAGE": {
+      "id": 4,
+      "en": "Operate Storage",
+      "zhHans": "扩容仓库",
+      "category": "logistics"
+    },
+    "PWR_OPERATE_LAB": {
+      "id": 5,
+      "en": "Operate Lab",
+      "zhHans": "加速实验室",
+      "category": "economy"
+    },
+    "PWR_OPERATE_EXTENSION": {
+      "id": 6,
+      "en": "Operate Extension",
+      "zhHans": "充能扩展",
+      "category": "logistics"
+    },
+    "PWR_OPERATE_OBSERVER": {
+      "id": 7,
+      "en": "Operate Observer",
+      "zhHans": "强化观察者",
+      "category": "logistics"
+    },
+    "PWR_OPERATE_TERMINAL": {
+      "id": 8,
+      "en": "Operate Terminal",
+      "zhHans": "强化终端",
+      "category": "logistics"
+    },
+    "PWR_DISRUPT_SPAWN": {
+      "id": 9,
+      "en": "Disrupt Spawn",
+      "zhHans": "干扰敌方母巢",
+      "category": "offense"
+    },
+    "PWR_DISRUPT_TOWER": {
+      "id": 10,
+      "en": "Disrupt Tower",
+      "zhHans": "干扰敌方塔",
+      "category": "offense"
+    },
+    "PWR_DISRUPT_SOURCE": {
+      "id": 11,
+      "en": "Disrupt Source",
+      "zhHans": "冻结能量源",
+      "category": "offense"
+    },
+    "PWR_SHIELD": {
+      "id": 12,
+      "en": "Shield",
+      "zhHans": "能量护盾",
+      "category": "defense"
+    },
+    "PWR_REGEN_SOURCE": {
+      "id": 13,
+      "en": "Regen Source",
+      "zhHans": "能量源再生",
+      "category": "economy"
+    },
+    "PWR_REGEN_MINERAL": {
+      "id": 14,
+      "en": "Regen Mineral",
+      "zhHans": "矿物再生",
+      "category": "economy"
+    },
+    "PWR_DISRUPT_TERMINAL": {
+      "id": 15,
+      "en": "Disrupt Terminal",
+      "zhHans": "封锁敌方终端",
+      "category": "offense"
+    },
+    "PWR_OPERATE_POWER": {
+      "id": 16,
+      "en": "Operate Power",
+      "zhHans": "强化超能母巢",
+      "category": "economy"
+    },
+    "PWR_FORTIFY": {
+      "id": 17,
+      "en": "Fortify",
+      "zhHans": "绝对加固",
+      "category": "defense"
+    },
+    "PWR_OPERATE_CONTROLLER": {
+      "id": 18,
+      "en": "Operate Controller",
+      "zhHans": "强化控制器",
+      "category": "economy"
+    },
+    "PWR_OPERATE_FACTORY": {
+      "id": 19,
+      "en": "Operate Factory",
+      "zhHans": "赋能工厂",
+      "category": "economy"
+    }
+  },
+  "terms": {
+    "shard": {
+      "en": "Shard",
+      "zhHans": "Shard"
+    },
+    "cpu": {
+      "en": "CPU",
+      "zhHans": "CPU"
+    },
+    "bucket": {
+      "en": "Bucket",
+      "zhHans": "CPU Bucket",
+      "shortZh": "桶"
+    },
+    "gcl": {
+      "en": "Global Control Level (GCL)",
+      "zhHans": "全局控制等级 (GCL)",
+      "shortZh": "GCL"
+    },
+    "gpl": {
+      "en": "Global Power Level (GPL)",
+      "zhHans": "全局超能等级 (GPL)",
+      "shortZh": "GPL"
+    },
+    "rcl": {
+      "en": "Room Control Level (RCL)",
+      "zhHans": "控制器等级 (RCL)",
+      "shortZh": "RCL"
+    },
+    "credits": {
+      "en": "Credits",
+      "zhHans": "信用点"
+    },
+    "ttl": {
+      "en": "Time to Live (TTL)",
+      "zhHans": "剩余寿命",
+      "shortZh": "TTL"
+    },
+    "safeMode": {
+      "en": "Safe Mode",
+      "zhHans": "安全模式"
+    },
+    "segment": {
+      "en": "Segment",
+      "zhHans": "存储段 (Segment)",
+      "shortZh": "Segment"
+    },
+    "room": {
+      "en": "Room",
+      "zhHans": "房间"
+    },
+    "creep": {
+      "en": "Creep",
+      "zhHans": "creep"
+    },
+    "powerCreep": {
+      "en": "Power Creep",
+      "zhHans": "超能 creep",
+      "shortZh": "power creep"
+    },
+    "flag": {
+      "en": "Flag",
+      "zhHans": "旗帜"
+    },
+    "constructionSite": {
+      "en": "Construction Site",
+      "zhHans": "建筑工地",
+      "shortZh": "工地"
+    },
+    "tick": {
+      "en": "Tick",
+      "zhHans": "Tick"
+    },
+    "memory": {
+      "en": "Memory",
+      "zhHans": "内存 (Memory)",
+      "shortZh": "Memory"
+    },
+    "bodyPart": {
+      "en": "Body Part",
+      "zhHans": "身体部件",
+      "shortZh": "部件"
+    },
+    "fatigue": {
+      "en": "Fatigue",
+      "zhHans": "疲劳"
+    },
+    "hits": {
+      "en": "Hits",
+      "zhHans": "耐久",
+      "shortZh": "血量"
+    },
+    "highway": {
+      "en": "Highway",
+      "zhHans": "高速公路"
+    },
+    "sourceKeeperRoom": {
+      "en": "Keeper Room (SK)",
+      "zhHans": "守卫房 (SK)",
+      "shortZh": "SK"
+    },
+    "centerPortal": {
+      "en": "Center Portal",
+      "zhHans": "中心传送门"
+    },
+    "noviceArea": {
+      "en": "Novice Area",
+      "zhHans": "新手区"
+    },
+    "respawnArea": {
+      "en": "Respawn Area",
+      "zhHans": "重生区"
+    },
+    "stronghold": {
+      "en": "Stronghold",
+      "zhHans": "要塞"
+    },
+    "terrainPlain": {
+      "en": "Plain",
+      "zhHans": "平地"
+    },
+    "terrainSwamp": {
+      "en": "Swamp",
+      "zhHans": "沼泽"
+    },
+    "terrainWall": {
+      "en": "Natural Wall",
+      "zhHans": "天然墙壁",
+      "shortZh": "自然墙"
+    },
+    "reservation": {
+      "en": "Reservation",
+      "zhHans": "预订"
+    },
+    "roomVisual": {
+      "en": "RoomVisual",
+      "zhHans": "房间视觉效果 (RoomVisual)",
+      "shortZh": "RoomVisual"
+    },
+    "mapVisual": {
+      "en": "Map Visuals",
+      "zhHans": "地图视觉效果",
+      "shortZh": "MapVisual"
+    },
+    "boost": {
+      "en": "Boost",
+      "zhHans": "强化"
+    },
+    "marketFee": {
+      "en": "Order Fee",
+      "zhHans": "挂单手续费",
+      "shortZh": "手续费"
+    },
+    "freight": {
+      "en": "Freight",
+      "zhHans": "能量路费",
+      "shortZh": "路费"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "screeps-glossary",
+  "version": "0.1.0",
+  "description": "Minimal bilingual (English / Simplified Chinese) terminology dictionary for Screeps ecosystems.",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./glossary.json": "./glossary.json"
+  },
+  "files": [
+    "glossary.json",
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "keywords": [
+    "screeps",
+    "glossary",
+    "i18n",
+    "zh-hans",
+    "terminology"
+  ],
+  "license": "MIT"
+}
