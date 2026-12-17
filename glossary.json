@@ -665,7 +665,7 @@
     },
     "powerCreep": {
       "en": "Power Creep",
-      "zhHans": "power creep",
+      "zhHans": "Power Creep",
       "category": "roomObject"
     },
     "energy": {
@@ -857,8 +857,7 @@
     },
     "powerCreep": {
       "en": "Power Creep",
-      "zhHans": "Power Creep",
-      "shortZh": "power creep"
+      "zhHans": "Power Creep"
     },
     "flag": {
       "en": "Flag",

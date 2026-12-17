@@ -199,7 +199,7 @@ import rawGlossary from 'screeps-glossary/glossary.json';
 | `ruin` | Ruin | 废墟 | — | `roomObject` |
 | `flag` | Flag | 旗帜 | — | `roomObject` |
 | `creep` | Creep | creep | — | `roomObject` |
-| `powerCreep` | Power Creep | power creep | — | `roomObject` |
+| `powerCreep` | Power Creep | Power Creep | — | `roomObject` |
 | `energy` | Dropped Energy | 掉落能量 | — | `roomObject` |
 | `resource` | Dropped Resource | 掉落资源 | — | `roomObject` |
 
@@ -244,7 +244,7 @@ import rawGlossary from 'screeps-glossary/glossary.json';
 | `segment` | Segment | 存储段 (Segment) | Segment |
 | `room` | Room | 房间 | — |
 | `creep` | Creep | creep | — |
-| `powerCreep` | Power Creep | Power Creep | power creep |
+| `powerCreep` | Power Creep | Power Creep | — |
 | `flag` | Flag | 旗帜 | — |
 | `constructionSite` | Construction Site | 建筑工地 | 工地 |
 | `tick` | Tick | Tick | — |
